@@ -23,12 +23,6 @@
 
 ---
 
-## Demo Video
-
-[![ARDEN Demo Video](https://img.youtube.com/vi/L2KalKY0AOI/maxresdefault.jpg)](https://youtu.be/L2KalKY0AOI)
-
----
-
 ## Submission Documents
 
 | Document | Link |
