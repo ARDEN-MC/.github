@@ -30,7 +30,7 @@
 | Software Requirements Specification (SRS) | [Group_30_SRS.pdf](https://arden-mc.github.io/docs/Group_30_SRS.pdf) |
 | Design & Verification and Validation | [Group_30_Design_VnV.pdf](https://arden-mc.github.io/docs/Group_30_Design_VnV.pdf) |
 | Final Reflection | [Group_30_Reflection.pdf](https://arden-mc.github.io/docs/Group_30_Reflection.pdf) |
-| Capstone Poster | [ARDEN_Capstone_Poster.pdf](https://arden-mc.github.io/docs/ARDEN_Capstone_Poster.pdf) |
+| Capstone Poster | [ARDEN_Capstone_Poster.png](https://arden-mc.github.io/docs/ARDEN_Capstone_Poster.png) |
 
 ---
 
